@@ -1,0 +1,8 @@
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\bin\Debug\Caso_3.exe.config
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\bin\Debug\Caso_3.exe
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\bin\Debug\Caso_3.pdb
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\obj\Debug\Caso_3.csproj.AssemblyReference.cache
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\obj\Debug\Caso_3.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\obj\Debug\Caso_3.exe
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\obj\Debug\Caso_3.pdb
+C:\Users\Dell\Documents\ProgEstr\S9\s3\Caso_3\obj\Debug\Caso_3.exe.config
